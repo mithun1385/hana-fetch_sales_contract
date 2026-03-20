@@ -1,0 +1,7 @@
+{
+  "service/service-specs/API_SALES_CONTRACT_SRV.edmx": {
+    "packageName": "api_sales_contract_srv",
+    "directoryName": "API_SALES_CONTRACT_SRV",
+    "basePath": "/sap/opu/odata/sap/API_SALES_CONTRACT_SRV"
+  }
+}
